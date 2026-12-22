@@ -1,0 +1,5 @@
+/* pages/policy/style.css */
+#workspace[data-page="policy"] .terms {
+  max-height: none;
+  overflow: visible;
+}

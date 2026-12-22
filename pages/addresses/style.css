@@ -1,0 +1,83 @@
+/* pages/addresses/style.css */
+#workspace[data-page="addresses"]:not(:has(> .account-layout)) {
+  max-width: 810px;
+}
+#workspace[data-page="addresses"]:not(:has(> .account-layout)) .narrow {
+  max-width: none;
+  padding: 24px 28px;
+}
+#workspace[data-page="addresses"] form {
+  gap: 12px 18px;
+}
+#workspace[data-page="addresses"] form label:last-of-type {
+  grid-column: 1/-1;
+}
+#workspace[data-page="addresses"] input {
+  margin-top: 4px;
+  padding: 7px 12px;
+  min-height: 42px;
+}
+@media (max-width: 640px) {
+  #workspace[data-page="addresses"] form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+#workspace[data-page="addresses"] form {
+  scroll-margin-top: 48px;
+}
+
+#workspace .delivery-book > p {
+  color: #526658;
+  margin: 0 0 16px;
+}
+#workspace .delivery-book details {
+  margin-top: 18px;
+}
+#workspace .delivery-book summary {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  margin-inline: auto 0;
+  padding: 8px 18px;
+  border: 1px solid var(--primary);
+  border-radius: 12px;
+  box-shadow: none;
+  background: var(--primary);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  transition:
+    background-color 0.18s,
+    border-color 0.18s;
+}
+#workspace .delivery-book summary::before {
+  content: "";
+  flex: 0 0 15px;
+  width: 15px;
+  height: 15px;
+  background:
+    linear-gradient(currentColor, currentColor) center/100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center/2px 100% no-repeat;
+}
+#workspace .delivery-book details[open] summary::before {
+  background-size:
+    100% 2px,
+    0 0;
+}
+#workspace .delivery-book summary:hover {
+  border-color: var(--primary);
+  background: var(--dark);
+}
+#workspace .delivery-book summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+#workspace .delivery-book form {
+  margin-top: 16px;
+}
+#workspace .delivery-book summary::-webkit-details-marker {
+  display: none;
+}

@@ -1,0 +1,6 @@
+/* pages/register/style.css */
+@media (max-width: 850px) {
+  #workspace[data-page="register"] .seal {
+    display: none;
+  }
+}

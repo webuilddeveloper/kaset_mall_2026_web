@@ -1,0 +1,139 @@
+/* pages/orders/style.css */
+#workspace[data-page="orders"] a.panel {
+  display: block;
+}
+.km-side {
+  text-align: center;
+}
+.km-side small {
+  margin: 8px auto 20px;
+}
+#workspace .km-tools h2 {
+  margin: 0 auto 0 0;
+  font-size: 23px;
+}
+.km-tools label {
+  position: relative;
+  min-width: 0;
+}
+.km-tools svg {
+  position: absolute;
+  top: 14px;
+  left: 12px;
+}
+#workspace .km-tools input {
+  padding-left: 36px;
+  width: 218px;
+  max-width: 100%;
+}
+.km-ref {
+  padding-bottom: 16px;
+  border-bottom: 1px dashed var(--line);
+  font-size: 14px;
+  color: var(--muted);
+}
+.km-ref time {
+  margin-left: auto;
+}
+.km-images {
+  margin: 18px 0;
+}
+.km-buttons {
+  margin-top: 20px;
+}
+#workspace .km-buttons > * {
+  flex: 1;
+  padding: 9px 4px;
+  text-align: center;
+  font-size: 14px;
+}
+@media (max-width: 1060px) {
+  .km-tools h2 {
+    width: 100%;
+  }
+}
+
+@media (max-width: 800px) {
+  .km-orders {
+    grid-template-columns: 100%;
+  }
+  .km-side {
+    order: 2;
+  }
+  .km-side .km-links {
+    grid-template-columns: 1fr 1fr;
+  }
+  .km-side .km-links a {
+    padding: 8px;
+    gap: 5px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 680px) {
+  .km-record {
+    padding: 13px;
+  }
+  .km-ref {
+    gap: 5px;
+  }
+  .km-buttons {
+    gap: 6px;
+  }
+}
+
+.km-status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+#workspace .km-status button {
+  background: transparent;
+  color: #687969;
+  border-radius: 50%;
+  padding: 0;
+  width: 28px;
+  height: 28px;
+  font: bold 18px/1 sans-serif;
+}
+
+#workspace[data-page="orders"] .km-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  align-items: center;
+  gap: 14px;
+}
+#workspace[data-page="orders"] .km-tools h2 {
+  grid-column: 1 / -1;
+  margin: 0 0 6px;
+}
+#workspace[data-page="orders"] .km-tools :is(input, select) {
+  width: 100%;
+  height: 46px;
+  margin: 0;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#workspace[data-page="orders"] .km-tools svg {
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+#workspace[data-page="orders"] #orderFilter {
+  appearance: none;
+  padding: 10px 42px 10px 14px;
+  background: white
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%232e7d32' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")
+    no-repeat right 14px center;
+  cursor: pointer;
+}
+#workspace[data-page="orders"] #orderFilter:focus-visible {
+  outline: 3px solid #2e7d321c;
+  border-color: var(--primary);
+}
+@media (max-width: 560px) {
+  #workspace[data-page="orders"] .km-tools {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}

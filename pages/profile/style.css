@@ -1,0 +1,92 @@
+/* pages/profile/style.css */
+#workspace[data-page="profile"] .rowx {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 0;
+}
+#workspace[data-page="profile"] {
+  max-width: 1160px;
+  padding-top: 22px;
+}
+.account-person {
+  background: linear-gradient(115deg, #edf7ed, #f7fbef);
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  padding: 28px 34px;
+  color: #516655;
+  font-size: 15px;
+}
+.account-person strong {
+  display: block;
+  color: var(--ink);
+  font-size: 23px;
+  line-height: 1.35;
+  margin-bottom: 3px;
+}
+.avatar-picker {
+  position: relative;
+  cursor: pointer;
+  flex: none;
+}
+.avatar-picker i {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  border-radius: 50%;
+  background: white;
+  color: var(--g);
+  width: 34px;
+  height: 34px;
+  box-shadow: 0 2px 10px #0002;
+  display: grid;
+  place-items: center;
+}
+#workspace .avatar-picker input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  height: 100%;
+  margin: 0;
+}
+.avatar-picker:focus-within {
+  outline: 2px solid var(--g);
+  border-radius: 50%;
+}
+.account-details {
+  padding: 28px 34px;
+}
+#workspace .account-details h2 {
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+.account-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+@media (max-width: 560px) {
+  .account-fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+  .account-person {
+    gap: 14px;
+  }
+  .account-person strong {
+    font-size: 19px;
+  }
+  .account-details {
+    padding: 16px;
+  }
+}
+
+.profile-shipping {
+  border-top: 1px solid var(--line);
+  padding: 20px 32px;
+  background: #f9fcf8;
+}
+#workspace[data-page="profile"] .member-content {
+  padding: 0;
+}

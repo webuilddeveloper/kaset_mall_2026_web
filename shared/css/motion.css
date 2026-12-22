@@ -1,0 +1,26 @@
+/* Shared motion. Content remains visible when animation is unavailable. */
+@media (prefers-reduced-motion: no-preference) {
+  :is(button, a.cta, a.soft, .km-access a, .shop-display-actions a) {
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
+  }
+  :is(input, select, textarea) {
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+  }
+  .seller-nav button, .order-tabs button {
+    transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease;
+  }
+  details[open] > :is(form, .delivery-book) {
+    animation: km-form-appear 220ms ease-out;
+  }
+  @keyframes km-form-appear {
+    from { opacity: .55; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .product { transition: box-shadow 200ms ease, border-color 200ms ease; }
+  .product:hover { box-shadow: 0 8px 24px #19472a12; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

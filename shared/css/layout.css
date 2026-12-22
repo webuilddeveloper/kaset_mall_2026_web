@@ -1,0 +1,11 @@
+.preserve-lines {
+  white-space: pre-line;
+}
+html {
+  scrollbar-gutter: stable;
+}
+#page-load-error {
+  margin: 32px auto;
+  max-width: 760px;
+  padding: 24px;
+}

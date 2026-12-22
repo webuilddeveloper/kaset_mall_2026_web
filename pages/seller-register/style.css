@@ -1,0 +1,23 @@
+#workspace .seller-registration { max-width:880px;margin:auto; }
+.seller-register-heading { padding:24px;border:1px solid var(--line);border-radius:16px;background:#f2f8ef;margin-bottom:20px; }
+.seller-register-heading>span { color:var(--primary);font-size:14px; }
+#workspace .seller-register-heading h2 { margin:8px 0; }
+#workspace .seller-registration p { font-size:14px;color:var(--muted);line-height:1.7; }
+.seller-registration form { display:grid;gap:20px; }
+.seller-registration fieldset { min-width:0;border:1px solid var(--line);border-radius:14px;padding:20px;background:white; }
+.seller-registration legend { padding:0 8px;color:var(--dark);font-weight:600;font-size:18px; }
+.registration-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px; }
+#workspace .seller-registration label { display:grid;gap:6px;min-width:0;font-size:15px; }
+#workspace .seller-registration :is(input:not([type=checkbox]),select,textarea) { display:block;width:100%;min-width:0;margin:0;background:white;font:inherit;border:1px solid var(--line);border-radius:10px;padding:12px; }
+.registration-wide { grid-column:1/-1; }
+.seller-documents summary { cursor:pointer;padding:14px;border-radius:10px;background:var(--soft);color:var(--primary); }
+.seller-documents[open] summary { margin-bottom:16px; }
+.seller-documents ul { padding-left:22px;color:var(--muted);font-size:14px;line-height:1.8; }
+#workspace .seller-document { padding:14px;border:1px dashed #bbd1bc;border-radius:10px;margin-top:12px; }
+.seller-document>span { color:var(--muted);font-size:12px; }
+#workspace .seller-registration .seller-agreement { display:flex;gap:10px;align-items:flex-start; }
+.seller-agreement input { flex:none;margin-top:5px; }
+#workspace .seller-registration [role=alert] { color:#a23420;white-space:pre-line; }
+#workspace .seller-registration button.cta { width:100%;margin:0;min-height:48px; }
+.seller-registration .switch-member { text-align:center;margin-top:20px; }
+@media(max-width:600px) { .registration-grid { grid-template-columns:minmax(0,1fr); } .seller-registration fieldset,.seller-register-heading { padding:16px; } }

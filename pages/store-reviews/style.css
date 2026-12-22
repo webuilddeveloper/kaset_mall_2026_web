@@ -1,0 +1,120 @@
+/* pages/store-reviews/style.css */
+.store-reviews-page {
+  max-width: 1040px;
+  margin: auto;
+}
+.reviews-page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+#workspace .reviews-page-heading p {
+  margin: 0 0 6px;
+  color: #6c7b6c;
+  font-size: 14px;
+}
+#workspace .reviews-page-heading h2 {
+  margin: 0;
+  font-size: 26px;
+}
+.reviews-page-heading > .soft {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+.reviews-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+.reviews-summary {
+  padding: 24px;
+  border: 1px solid #e0e9dc;
+  border-radius: 16px;
+  background: #f7faf5;
+}
+.review-score {
+  font-size: 48px;
+  color: #256f37;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 16px;
+}
+.review-score small {
+  font-size: 16px;
+  font-weight: 400;
+  color: #73806f;
+  margin-left: 8px;
+}
+.reviews-summary > p {
+  font-size: 13px;
+  color: #73806f;
+  margin: 4px 0 20px;
+}
+.review-distribution > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 9px 0;
+  font-size: 13px;
+  color: #817044;
+}
+.review-distribution meter {
+  flex: 1;
+  min-width: 0;
+  height: 12px;
+  accent-color: #3a8143;
+}
+.review-distribution small {
+  min-width: 18px;
+  text-align: right;
+  color: #71816d;
+}
+.reviews-feed {
+  border: 1px solid #e0e9dc;
+  border-radius: 16px;
+  overflow: hidden;
+  background: white;
+}
+.reviews-feed-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  padding: 20px 24px;
+  background: #fafcf8;
+}
+.reviews-feed-heading > span {
+  font-size: 13px;
+  color: #72806f;
+}
+#workspace .reviews-feed .shop-review {
+  padding: 24px;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid #e6ede2;
+  border-radius: 0;
+}
+@media (max-width: 700px) {
+  .reviews-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .reviews-summary {
+    padding: 20px;
+  }
+  .review-distribution {
+    max-width: 400px;
+  }
+  #workspace .reviews-page-heading h2 {
+    font-size: 22px;
+  }
+  .reviews-page-heading {
+    gap: 12px;
+  }
+}

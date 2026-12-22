@@ -1,0 +1,151 @@
+/* pages/coupons/style.css */
+@media (max-width: 600px) {
+  #workspace[data-page="coupons"] .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.coupon-page {
+  container-type: inline-size;
+}
+#workspace .coupon-page h2 {
+  margin: 0 0 16px;
+}
+#workspace .coupon-page h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  margin: 26px 0 12px;
+}
+.coupon-page h3 span {
+  background: var(--soft);
+  color: var(--dark);
+  border-radius: 18px;
+  font-size: 14px;
+  padding: 1px 10px;
+}
+.reward-week {
+  background: linear-gradient(120deg, #ebf7eb, #f9fbef);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+}
+.reward-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: #496751;
+  font-size: 14px;
+}
+.reward-top strong {
+  color: var(--dark);
+  font-size: 21px;
+}
+.reward-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 18px;
+}
+.reward-days > div {
+  padding: 11px 0;
+  border-radius: 12px;
+  background: white;
+  color: #59715e;
+  font-size: 13px;
+}
+.reward-days b {
+  font-size: 16px;
+}
+.reward-days .today {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 10px #216a2424;
+}
+.reward-days .today svg {
+  color: white;
+}
+.reward-days .earned {
+  background: var(--mint);
+  color: var(--dark);
+}
+.voucher-empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--muted);
+  border: 1px dashed #cddfcc;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.voucher-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+  gap: 14px;
+}
+.voucher {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  padding-right: 12px;
+  font-size: 13px;
+  color: #5c7061;
+}
+.voucher-value {
+  align-self: stretch;
+  background: var(--soft);
+  min-height: 98px;
+  border-right: 1px dashed #afcfb2;
+  color: var(--dark);
+  font-size: 19px;
+}
+.voucher-info {
+  padding: 14px 0;
+  line-height: 1.6;
+}
+.voucher-info b {
+  font-size: 15px;
+  color: #193a29;
+}
+#workspace .voucher .cta {
+  min-width: 0;
+  min-height: 36px;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 20px;
+}
+@container (max-width:540px) {
+  .reward-week {
+    padding: 12px;
+  }
+  .reward-days {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+  }
+  .reward-days > div:last-child {
+    grid-column: span 2;
+  }
+  .reward-top strong {
+    font-size: 18px;
+  }
+  #workspace .reward-top button {
+    width: 100%;
+  }
+  .voucher {
+    grid-template-columns: 60px 1fr auto;
+    gap: 7px;
+    padding-right: 6px;
+  }
+  .voucher-value {
+    font-size: 16px;
+  }
+  #workspace .voucher .cta {
+    padding: 6px 10px;
+  }
+}
