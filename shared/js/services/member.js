@@ -41,8 +41,15 @@ export function register() {
         body: JSON.stringify(data),
         signal: AbortSignal.timeout(15000),
       });
-    } catch {
-      throw Error("เชื่อมต่อระบบสมาชิกไม่ได้ กรุณาตรวจสอบเซิร์ฟเวอร์");
+    } catch (cause) {
+      const message = cause.name === "TimeoutError"
+        ? "ระบบสมาชิกตอบกลับช้า กรุณารีเฟรชเพื่อตรวจสอบข้อมูล"
+        : base
+          ? "เชื่อมต่อระบบสมาชิกพอร์ต 5510 ไม่ได้ กรุณาเปิด Start-KasetMall.command แล้วรีเฟรชแท็บนี้"
+          : "เชื่อมต่อระบบสมาชิกไม่ได้ กรุณาตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง";
+      const error = new Error(message, { cause });
+      error.code = "MEMBER_CONNECTION";
+      throw error;
     }
     if (res.status === 409)
       throw Error(

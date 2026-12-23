@@ -256,5 +256,14 @@ async function start() {
 }
 start().catch((error) => {
   console.error(error);
-  document.querySelector("#app").textContent = "ไม่สามารถเปิดหน้านี้ได้ กรุณารีเฟรชหน้าเว็บ";
+  const root = document.querySelector("#app");
+  root.textContent = error.code === "MEMBER_CONNECTION"
+    ? error.message
+    : "ไม่สามารถเปิดหน้านี้ได้ กรุณารีเฟรชหน้าเว็บ";
+  const retry = document.createElement("button");
+  retry.type = "button";
+  retry.className = "soft";
+  retry.textContent = "ลองอีกครั้ง";
+  retry.addEventListener("click", () => location.reload());
+  root.append(" ", retry);
 });
